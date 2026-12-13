@@ -9,3 +9,11 @@ __pycache__/
 logs/
 *.bak
 *.orig
+
+# Large eval dumps (>100MB, exceed GitHub limit)
+results/dumps/**/*.npz
+results/dumps/**
+!results/dumps/*/
+!results/dumps/*/metrics.json
+# Retrieval grids are regenerable with tools/analysis/visualize_retrieval.py (the report keeps its own copies)
+results/vis/**/*.png

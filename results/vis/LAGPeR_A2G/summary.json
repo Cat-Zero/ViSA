@@ -1,0 +1,31 @@
+{
+ "dump": "results/dumps/LAGPeR/LAGPeR_A2G.npz",
+ "n_queries": 3046,
+ "n_valid_queries": 3046,
+ "n_failures": 1807,
+ "rank1": 40.676296782665794,
+ "mAP": 29.870488273497216,
+ "failure_top1_same_view_as_query_pct": 0.0,
+ "failure_top1_same_camera_pct": 0.0,
+ "failure_first_true_match_rank_median": 22.0,
+ "success_queries": [
+  {
+   "path": "datasets/LAGPeR/query_aerial/2458/2458_c19_000016.jpg",
+   "ap": 1.0
+  },
+  {
+   "path": "datasets/LAGPeR/query_aerial/2418/2418_c19_000007.jpg",
+   "ap": 1.0
+  }
+ ],
+ "failure_queries": [
+  {
+   "path": "datasets/LAGPeR/query_aerial/2314/2314_c19_000017.jpg",
+   "first_true_match_rank": 7809
+  },
+  {
+   "path": "datasets/LAGPeR/query_aerial/1931/1931_c22_000004.jpg",
+   "first_true_match_rank": 5085
+  }
+ ]
+}

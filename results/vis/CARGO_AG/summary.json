@@ -1,0 +1,31 @@
+{
+ "dump": "results/dumps/CARGO/CARGO_AG.npz",
+ "n_queries": 134,
+ "n_valid_queries": 94,
+ "n_failures": 32,
+ "rank1": 65.95744680851064,
+ "mAP": 65.62213772583961,
+ "failure_top1_same_view_as_query_pct": 0.0,
+ "failure_top1_same_camera_pct": 0.0,
+ "failure_first_true_match_rank_median": 9.0,
+ "success_queries": [
+  {
+   "path": "datasets/CARGO/query/Cam4/Cam4_day_2554_96.jpg",
+   "ap": 1.0
+  },
+  {
+   "path": "datasets/CARGO/query/Cam4/Cam4_day_4712_85.jpg",
+   "ap": 1.0
+  }
+ ],
+ "failure_queries": [
+  {
+   "path": "datasets/CARGO/query/Cam1/Cam1_night_2523_14.jpg",
+   "first_true_match_rank": 2721
+  },
+  {
+   "path": "datasets/CARGO/query/Cam5/Cam5_night_2571_124.jpg",
+   "first_true_match_rank": 358
+  }
+ ]
+}
